@@ -1,0 +1,35 @@
+---
+title: "Documento de Ejemplo para Texto a Voz"
+author: "Demo TTS"
+date: "2026-01-28"
+format: html
+---
+
+# Introducción
+
+Este es un documento de ejemplo en formato Quarto markdown que demuestra la funcionalidad de texto a voz. La herramienta extraerá este texto legible y lo convertirá en audio.
+
+## Sección en Español
+
+Bienvenido a esta demostración de texto a voz. Esta herramienta puede leer archivos de Quarto markdown y convertirlos en voz natural usando modelos de código abierto.
+
+### Características
+
+La herramienta admite:
+
+- Lectura de archivos Quarto markdown
+- Extracción de contenido de texto limpio
+- Conversión de texto a voz en inglés y español
+- Guardado de audio como archivos WAV
+
+## Cómo Funciona
+
+El sistema procesa tu documento eliminando bloques de código, metadatos YAML y formato markdown, dejando solo el contenido de texto legible. Este texto se convierte luego en voz usando modelos TTS de código abierto de alta calidad.
+
+### Ejemplo de Uso
+
+Simplemente ejecuta la herramienta con tu archivo de documento y generará un archivo de audio que lee el contenido en voz alta. Puedes elegir entre voces en inglés y español.
+
+## Conclusión
+
+Esta herramienta facilita la creación de versiones de audio de tus documentos Quarto, lo cual puede ser útil para accesibilidad, aprendizaje, o simplemente para escuchar contenido mientras te desplazas.

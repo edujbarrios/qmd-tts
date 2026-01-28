@@ -1,0 +1,35 @@
+---
+title: "Sample Document for Text-to-Speech"
+author: "TTS Demo"
+date: "2026-01-28"
+format: html
+---
+
+# Introduction
+
+This is a sample Quarto markdown document that demonstrates the text-to-speech functionality. The tool will extract this readable text and convert it to speech.
+
+## English Section
+
+Welcome to this text-to-speech demonstration. This tool can read Quarto markdown files and convert them into natural-sounding speech using open-source models.
+
+### Features
+
+The tool supports:
+
+- Reading Quarto markdown files
+- Extracting clean text content
+- Converting text to speech in English and Spanish
+- Saving audio as WAV files
+
+## How It Works
+
+The system processes your document by removing code blocks, YAML frontmatter, and markdown formatting, leaving only the readable text content. This text is then converted to speech using high-quality open-source TTS models.
+
+### Example Usage
+
+Simply run the tool with your document file, and it will generate an audio file that reads the content aloud. You can choose between English and Spanish voices.
+
+## Conclusion
+
+This tool makes it easy to create audio versions of your Quarto documents, which can be useful for accessibility, learning, or simply listening to content on the go.

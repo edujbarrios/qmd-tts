@@ -1,0 +1,4 @@
+# Text-to-Speech dependencies
+# Using gTTS (Google Text-to-Speech) for Python 3.12+ compatibility
+gTTS>=2.3.0
+pydub>=0.25.1
